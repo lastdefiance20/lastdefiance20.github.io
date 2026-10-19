@@ -1,6 +1,6 @@
 papers:
-  - title: "[P4] PonderPounce-WM: When Does Predicting the Future Help Context-Dependent Robot Control?"
-    id: "P4"
+  - title: "[P3] PonderPounce-WM: When Does Predicting the Future Help Context-Dependent Robot Control?"
+    id: "P3"
     authors: "<b><u>Jaeyoon Jung</u></b>, Suhwan Choi, Yunsung Lee, Youngjae Yu"
     venue: "Under Review"
     year: "Preprint"
@@ -12,7 +12,6 @@ papers:
     authors: "Suhwan Choi*, <b><u>Jaeyoon Jung*</u></b>, Sungkyung Kim, Yunsung Lee, Youngjae Yu"
     venue: "Under Review"
     venue2: "Eighth Robot Learning Workshop (WRL) at NeurIPS, 2026"
-    year: "Preprint"
     website: "https://worv-ai.github.io/ponderpounce/"
     arxiv: "https://arxiv.org/abs/2608.24115"
     thumbnail: "/assets/publications/ponderpounce_ur/ponderpounce_thumbnail.png"
