@@ -1,4 +1,11 @@
 papers:
+  - title: "[P4] PonderPounce-WM: When Does Predicting the Future Help Context-Dependent Robot Control?"
+    id: "P4"
+    authors: "<b><u>Jaeyoon Jung</u></b>, Suhwan Choi, Yunsung Lee, Youngjae Yu"
+    venue: "Under Review"
+    year: "Preprint"
+    thumbnail: "/assets/publications/ponderpounce_wm_ur/ponderpounce_wm_thumbnail.png"
+
   - title: "[P2][W10] PonderPounce: A Pretrained MLLM as an Episode Context Engine for Robot Control"
     id: "P2"
     id2: "W10"
