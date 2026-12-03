@@ -1,4 +1,11 @@
 papers:
+  - title: "[P4] CCPL: Continuous Causal Predictive Learning for Spatially Queryable Visual Representations"
+    id: "P4"
+    authors: "Changho Choi, Jangha Lee, Sung Ju Lee, <b><u>Jaeyoon Jung</u></b>, June Young Yi, Minho Luke Kim, Jinkyu Kim, Youngjae Yu"
+    venue: "Under Review"
+    year: "Preprint"
+    arxiv: "https://arxiv.org/abs/2612.03985v1"
+
   - title: "[P3] PonderPounce-WM: When Does Predicting the Future Help Context-Dependent Robot Control?"
     id: "P3"
     authors: "<b><u>Jaeyoon Jung</u></b>, Suhwan Choi, Yunsung Lee, Youngjae Yu"
